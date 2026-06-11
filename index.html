@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>FlashCards</title><link rel="stylesheet" href="styles/main.css"/></head>
+<body><div id="app">
+  <header class="topbar"><span class="logo">🃏 FlashCards</span></header>
+  <div id="deck-view" class="view">
+    <div class="view-header"><h2>My Decks</h2><button id="btn-new-deck" class="btn-primary">+ New Deck</button></div>
+    <div id="deck-list" class="deck-list"></div>
+  </div>
+  <div id="study-view" class="view hidden">
+    <div class="study-header">
+      <button id="btn-exit-study">← Back</button>
+      <span id="study-progress">1/1</span>
+      <span id="study-streak"></span>
+    </div>
+    <div class="flashcard-wrap">
+      <div id="flashcard" class="flashcard">
+        <div class="card-face card-front-face"><div id="card-front"></div></div>
+        <div class="card-face card-back-face"><div id="card-back"></div></div>
+      </div>
+      <div class="flip-hint">Click to flip</div>
+    </div>
+    <div id="answer-btns" class="answer-btns hidden">
+      <button id="btn-wrong" class="btn-wrong">✗ Wrong</button>
+      <button id="btn-correct" class="btn-correct">✓ Correct</button>
+    </div>
+  </div>
+  <div id="results-view" class="view hidden">
+    <div class="results-card">
+      <h2>Session Complete!</h2>
+      <div id="result-score" class="result-score"></div>
+      <div class="result-actions">
+        <button id="btn-study-again" class="btn-primary">Study Again</button>
+        <button id="btn-back-decks">All Decks</button>
+      </div>
+    </div>
+  </div>
+  <div id="edit-view" class="view hidden">
+    <div class="edit-header">
+      <button id="btn-back-edit">← Back</button>
+      <h2 id="edit-deck-title"></h2>
+    </div>
+    <div class="add-card-form">
+      <input id="new-front" placeholder="Front (question)"/>
+      <input id="new-back" placeholder="Back (answer)"/>
+      <button id="btn-add-card" class="btn-primary">Add Card</button>
+    </div>
+    <div id="card-list" class="card-list"></div>
+  </div>
+</div>
+<script src="src/deck.js"></script><script src="src/app.js"></script></body></html>
