@@ -1,3 +1,7 @@
+## 🚀 Live Demo: [FlashCards](https://ishaansharmathedev.github.io/FlashCards/)
+
+> Try it in your browser: **[https://ishaansharmathedev.github.io/FlashCards/](https://ishaansharmathedev.github.io/FlashCards/)**
+
 # FlashCards
 
 A spaced-repetition flashcard app with decks, study mode, flip animation, and performance tracking.
